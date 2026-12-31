@@ -1,0 +1,69 @@
+name: kartinki
+description: "Mobile UI for SwarmUI API"
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+  flutter: ^3.50.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  chewie: 1.18.1
+  collection: any
+  dio: 5.12.0
+  file_saver: 0.9.1
+  flutter_archive: 6.3.4
+  flutter_background: 1.3.1
+  flutter_file_dialog: 3.3.8
+  flutter_form_builder: 11.0.0
+  flutter_image_compress: 2.5.2
+  flutter_reorderable_grid_view: 5.10.0
+  flutter_riverpod: 3.5.0
+  freezed: 4.0.3
+  freezed_annotation: 3.1.0
+  json_annotation: 4.12.0
+  hashlib: 4.2.6
+  image: 4.15.1
+  image_cropper: 14.1.0
+  image_picker: 1.2.4
+  intl: any
+  material_ui: 1.14.0
+  mime: 2.1.0
+  path: 1.9.1
+  path_provider: 2.1.7
+  share_plus: 13.3.1
+  swipe_image_gallery: 0.12.0
+  uuid: 4.7.0
+  video_player: 2.14.1
+  wakelock_plus: 1.8.2
+  web_socket_channel: 3.0.3
+
+  help_page:
+    git:
+      url: https://github.com/z80maniac/flutter_help_page.git
+      ref: 75a9352ccf14e0d7148f6e9ab0f63762b9ac3354
+  mega_form:
+    git:
+      url: https://github.com/z80maniac/mega_form.git
+      ref: d1f26e1b0e30a98e61648ccc917aae0a69d57d79
+  pad5:
+    git:
+      url: https://github.com/z80maniac/pad5.git
+      ref: d6b9d297746553fce5d7e0bcaa6f053ed8b52f85
+  typed_prefs:
+    git:
+      url: https://github.com/z80maniac/typed_prefs.git
+      ref: ae6796c60261d757613607cbc71958cb817e53df
+
+dev_dependencies:
+  analysis_server_plugin: 0.3.27
+  build_runner: 2.17.2
+  flutter_lints: 6.0.0
+  json_serializable: 6.15.2
+  riverpod_generator: 4.0.10
+
+flutter:
+  uses-material-design: true
